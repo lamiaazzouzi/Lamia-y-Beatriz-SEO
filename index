@@ -25,7 +25,14 @@
         </nav>
 
     </header>
+<h2>Aprender HTML desde cero</h2>
 
+<p>
+    Descubre cómo se construyen las páginas web,
+    qué son los encabezados y cómo funcionan los enlaces.
+</p>
+
+<a href="html.html">Entrar en Aprender HTML →</a>
     <main>
 
         <h2>Bienvenidos a nuestra web</h2>
