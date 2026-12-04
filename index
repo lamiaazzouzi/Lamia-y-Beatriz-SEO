@@ -1,3 +1,5 @@
+<!DOCTYPE html>
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
@@ -5,8 +7,71 @@
 
     <title>Lamia y Beatriz | Aprendiendo SEO</title>
 
-    <meta name="description" content="Lamia y Beatriz aprenden a crear páginas web y posicionarlas en Google desde cero.">
+    <meta name="description" content="Aprende con Lamia y Beatriz a crear páginas web y posicionarlas en Google desde cero.">
 
-    <!-- Verificación de Google Search Console -->
-    <meta name="google-site-verification" content="AQUI_VA_EL_CODIGO_REAL_DE_GOOGLE">
 </head>
+
+<body>
+
+    <header>
+
+        <h1>Lamia y Beatriz SEO</h1>
+
+        <p>Aprendiendo a crear páginas web y posicionarlas en Google.</p>
+
+        <nav>
+            <a href="index.html">Inicio</a> |
+            <a href="html.html">Aprender HTML</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <h2>Bienvenidos a nuestra web</h2>
+
+        <p>
+            Somos Lamia y Beatriz y estamos aprendiendo
+            a crear páginas web desde cero.
+        </p>
+
+        <h2>¿Qué queremos aprender?</h2>
+
+        <p>
+            Nuestro objetivo es comprender HTML, SEO,
+            Google Search Console y el posicionamiento
+            de páginas web en Internet.
+        </p>
+
+        <h2>Nuestros primeros pasos</h2>
+
+        <p>
+            Hemos creado nuestra primera página web
+            utilizando GitHub y HTML.
+        </p>
+
+        <p>
+            Queremos aprender cómo funcionan los títulos,
+            los párrafos, los enlaces y las direcciones URL.
+        </p>
+
+        <h2>Comienza a aprender</h2>
+
+        <p>
+            Entra en nuestra primera sección para descubrir
+            qué es HTML y cómo se construye una página web.
+        </p>
+
+        <a href="html.html">Entrar en la sección HTML →</a>
+
+    </main>
+
+    <footer>
+
+        <p>Proyecto educativo de Lamia y Beatriz.</p>
+
+    </footer>
+
+</body>
+</html>
+
